@@ -1,10 +1,5 @@
 ---
 import "../css/styles.css";
-
-const anisRequest = await ( await fetch("https://api.dotgg.gg/nikke/character/anis") ).json();
-const anisSkill1 = anisRequest.skills[0].description.replaceAll(/<[^>]*>/g, "").replaceAll( /{(.*?)}/g, "<b>x</b>") + "<br><br>";
-const anisSkill2 = anisRequest.skills[1].description.replaceAll(/<[^>]*>/g, "").replaceAll( /{(.*?)}/g, "<b>x</b>") + "<br><br>";
-const anisBurst = anisRequest.skills[2].description.replaceAll(/<[^>]*>/g, "").replaceAll( /{(.*?)}/g, "<b>x</b>");
 ---
 
 <html lang="en">
