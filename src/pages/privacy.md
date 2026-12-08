@@ -7,7 +7,7 @@ title: Rebuild Anisé - Privacy Policy
 
 # Privacy Policy
 
-*Last updated: June 12, 2026*
+*Last updated: December 9, 2026*
 
 ## I. Introduction
 
@@ -99,7 +99,6 @@ As a user, you have the right to:
 
 For questions, concerns, or data-related requests, you may contact me through the following channels:
 
-- **Reddit**: [`u/ANISNO1`](https://reddit.com/u/ANISNO1/)
 - **Discord**: `@skuqre`
 
 ## VII. Changes to this Policy

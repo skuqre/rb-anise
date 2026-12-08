@@ -7,7 +7,7 @@ title: Rebuild Anisé - Terms of Service
 
 # Terms of Service
 
-*Last updated: June 12, 2026*
+*Last updated: December 9, 2026*
 
 ## I. Introduction
 
@@ -78,7 +78,6 @@ I reserve the right to update or modify the Terms at any time. Continued use of 
 
 For questions, concerns, or data-related requests, you may contact me through the following channels:
 
-- **Reddit**: [`u/ANISNO1`](https://reddit.com/u/ANISNO1/)
 - **Discord**: `@skuqre`
 
 <br><br>
